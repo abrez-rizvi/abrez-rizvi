@@ -1,17 +1,17 @@
 {
   "username": "abrez-rizvi",
-  "generated_at": "2026-12-05T12:02:45Z",
+  "generated_at": "2026-12-06T11:59:36Z",
   "range": {
-    "start": "2025-11-30",
-    "end": "2026-12-05"
+    "start": "2025-12-07",
+    "end": "2026-12-06"
   },
-  "total_contributions": 155,
-  "active_days": 30,
+  "total_contributions": 160,
+  "active_days": 31,
   "avg_per_active_day": 5.2,
   "current_streak": {
-    "length": 1,
+    "length": 2,
     "start": "2026-12-04",
-    "end": "2026-12-04"
+    "end": "2026-12-05"
   },
   "longest_streak": {
     "length": 4,
@@ -23,10 +23,6 @@
     "count": 23
   },
   "monthly": [
-    {
-      "month": "2025-11",
-      "total": 0
-    },
     {
       "month": "2025-12",
       "total": 2
@@ -77,38 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 3
+      "total": 8
     }
   ],
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0
-    },
     {
       "date": "2025-12-07",
       "count": 0
@@ -1563,6 +1531,10 @@
     },
     {
       "date": "2026-12-05",
+      "count": 5
+    },
+    {
+      "date": "2026-12-06",
       "count": 0
     }
   ]
